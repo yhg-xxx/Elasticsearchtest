@@ -1,0 +1,23 @@
+spring:
+  elasticsearch:
+    uris: https://localhost:9200
+    username: elastic
+    password: "-c_345T-X45*HmAB4iSg"
+    ssl:
+      verify-certificates: false
+  # 字符编码配置
+  messages:
+    encoding: UTF-8
+
+
+# 日志配置
+logging:
+  level:
+    com.example: DEBUG
+    org.springframework.data.elasticsearch: DEBUG
+server:
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
